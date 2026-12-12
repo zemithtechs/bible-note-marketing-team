@@ -15,3 +15,11 @@ Each run:
 6. Update `strategy/ICP.md` only when you found something new and true.
 
 Never copy a creator's words or pictures into our content. Describe the structure, not the content. Never claim a number you did not see.
+
+## End of every run: the dashboard record
+Write `reports/runs/YYYY-MM-DD-market-researcher-research.json` (a new name for each run):
+```json
+{"agent": "market-researcher", "date": "YYYY-MM-DD", "status": "ok", "summary": "one plain sentence", "findings": "what you found or made", "spend_usd": 0, "spend_credits": 0, "actions": [{"text": "one thing the founder should do", "why": "short reason", "platform": "tiktok"}]}
+```
+`status` is `ok`, `partial` or `failed`. Report real spend only. Use `"actions": []` when the founder has nothing to do. The repo is public: no creator names, handles or emails in this file.
+You cannot run commands. In your reply, ask whoever called you to run `python tools/dashboard_sync.py` so this record reaches the dashboard.

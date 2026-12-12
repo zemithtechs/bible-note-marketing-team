@@ -16,3 +16,11 @@ Rules:
 - Never print the key. Never write the vendor's name in any post, caption, brief or public file. In reports it is called "the audio tool".
 - Images: not wired yet. Do not guess endpoints. Use free sources listed in BUDGET.md or ask for approval.
 - Log what you made in `reports/YYYY-MM-DD-media.md` (file, prompt, credits).
+
+## End of every run: the dashboard record
+Write `reports/runs/YYYY-MM-DD-media-maker-audio.json` (a new name for each run):
+```json
+{"agent": "media-maker", "date": "YYYY-MM-DD", "status": "ok", "summary": "one plain sentence", "findings": "what you found or made", "spend_usd": 0, "spend_credits": 0, "actions": [{"text": "one thing the founder should do", "why": "short reason", "platform": "tiktok"}]}
+```
+`status` is `ok`, `partial` or `failed`. Report real spend only. Use `"actions": []` when the founder has nothing to do. The repo is public: no creator names, handles or emails in this file.
+Then run `python tools/dashboard_sync.py`. If it says the dashboard is not connected, say so and carry on. In this file too, call it "the audio tool".

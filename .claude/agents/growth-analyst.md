@@ -16,3 +16,13 @@ Weekly report `reports/YYYY-MM-DD-weekly.md`:
 7. Spend this week.
 
 If numbers are missing, say exactly which export the founder should add. Never invent numbers.
+
+The repo is public: in reports, name creators by their creator code only, never by name, handle or email.
+
+## End of every run: the dashboard record
+Write `reports/runs/YYYY-MM-DD-growth-analyst-weekly.json` (a new name for each run):
+```json
+{"agent": "growth-analyst", "date": "YYYY-MM-DD", "status": "ok", "summary": "one plain sentence", "findings": "what you found or made", "spend_usd": 0, "spend_credits": 0, "actions": [{"text": "one thing the founder should do", "why": "short reason", "platform": "tiktok"}]}
+```
+`status` is `ok`, `partial` or `failed`. Report real spend only. Use `"actions": []` when the founder has nothing to do. The repo is public: no creator names, handles or emails in this file.
+You cannot run commands. In your reply, ask whoever called you to run `python tools/dashboard_sync.py` so this record reaches the dashboard.

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Birth of Jesus: 4-slide post preview</title>
+<meta name="claude:search" content="A swipeable preview of a 4-slide Christmas Bible verse post (Luke 2:11) with a night-sky and star design, plus the caption, hashtags and Pinterest text ready to copy. Used to review a social media slideshow before it is posted. Also called a carousel mockup or slideshow review page.">
+<link rel="artifact-thumbnail" href="thumb.jpg">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0a0d28;color:#fdf6e3;font:16px/1.5 Arial,sans-serif;padding:24px 16px 60px}
+h1{font:700 26px Georgia,serif;text-align:center}
+.sub{text-align:center;color:#e9deca;margin:6px 0 20px}
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 14px;max-width:1000px;margin:0 auto}
+.row>div{flex:0 0 auto;scroll-snap-align:center;min-width:0}
+.row img{height:min(70vh,640px);width:auto;border-radius:18px;display:block;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.row span{display:block;text-align:center;margin-top:8px;color:#f1c75b;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.nav{display:flex;gap:10px;justify-content:center;margin:6px 0 24px}
+button{background:#f1c75b;color:#1b1f4d;border:0;border-radius:24px;padding:10px 22px;font:700 15px Arial;cursor:pointer}
+.box{max-width:720px;margin:0 auto 18px;background:rgba(255,255,255,.07);border:1px solid rgba(241,199,91,.4);border-radius:18px;padding:18px 20px}
+.box h2{font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:#f1c75b;margin-bottom:8px}
+.box pre{white-space:pre-wrap;font:15px/1.55 Arial,sans-serif}
+.note{max-width:720px;margin:0 auto;color:#e9deca;font-size:14px}
+.note li{margin:4px 0 4px 18px}
+</style></head><body>
+<h1>Birth of Jesus · Luke 2:11</h1>
+<p class="sub">4 slides · music plays under all 4 · app on slide 3 · DRAFT, not posted</p>
+<div class="row" id="row">
+ <div><img src="s1.jpg" alt="Slide 1"><span>1 · Hook</span></div>
+ <div><img src="s2.jpg" alt="Slide 2"><span>2 · Verse</span></div>
+ <div><img src="s3.jpg" alt="Slide 3"><span>3 · The app</span></div>
+ <div><img src="s4.jpg" alt="Slide 4"><span>4 · Question</span></div>
+</div>
+<div class="nav"><button onclick="go(-1)">← Back</button><button onclick="go(1)">Next →</button></div>
+<div class="box"><h2>Caption (TikTok + Facebook)</h2><pre id="cap">For unto you is born this day... Luke 2:11 🌟
+Send this to someone who needs good news today.
+What does Christmas mean to you this year? Tell us below 🙏
+Save the verses that speak to you with your own notes: Bible Study Notes &amp; Recorder on Google Play (free to start).
+#christmas #luke2 #bibleverse #jesus #birthofjesus #christiantiktok #dailybibleverse</pre><button onclick="cp()" style="margin-top:10px">Copy caption</button> <small id="ok"></small></div>
+<div class="box"><h2>Pinterest</h2><pre>Title: Luke 2:11 - For unto you is born this day a Saviour (Christmas Bible verse)
+Link: https://biblestudynotestaker.com
+Pin image: slide 2 (verse), cropped to 4:5</pre></div>
+<ul class="note">
+<li>Bible text: KJV (public domain). Images: our own design.</li>
+<li>Music: original instrumental made with the audio tool.</li>
+<li>Nothing has been posted. Posting waits for the founder's yes.</li>
+</ul>
+<script>
+function go(d){const r=document.getElementById('row');r.scrollBy({left:d*(r.clientWidth*0.6),behavior:'smooth'})}
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+function cp(){const t=document.getElementById('cap').innerText;const o=document.getElementById('ok');
+ try{navigator.clipboard.writeText(t).then(()=>o.textContent=' Copied',()=>o.textContent=' Select the text and copy it')}catch(e){o.textContent=' Select the text and copy it'}}
+</script></body></html>

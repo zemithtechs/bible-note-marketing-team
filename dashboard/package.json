@@ -1,0 +1,11 @@
+{
+  "name": "bible-marketing-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx wrangler@4 dev --local --test-scheduled",
+    "db:local": "npx wrangler@4 d1 migrations apply bible-marketing --local",
+    "db:remote": "npx wrangler@4 d1 migrations apply bible-marketing --remote",
+    "deploy": "npx wrangler@4 deploy"
+  }
+}

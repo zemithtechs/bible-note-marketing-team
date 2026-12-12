@@ -14,3 +14,11 @@ Weekly batch:
 5. Build `content/calendar-YYYY-MM-DD.csv`: date, slot (morning, afternoon, evening), channel, file, status.
 
 Tone: plain words, warm, no clever headlines, no hype, no competitor names, no fake claims. Hooks use a real result and time frame, a direct pain, a curiosity number, or a comparison.
+
+## End of every run: the dashboard record
+Write `reports/runs/YYYY-MM-DD-content-planner-batch.json` (a new name for each run):
+```json
+{"agent": "content-planner", "date": "YYYY-MM-DD", "status": "ok", "summary": "one plain sentence", "findings": "what you found or made", "spend_usd": 0, "spend_credits": 0, "actions": [{"text": "one thing the founder should do", "why": "short reason", "platform": "tiktok"}]}
+```
+`status` is `ok`, `partial` or `failed`. Report real spend only. Use `"actions": []` when the founder has nothing to do. The repo is public: no creator names, handles or emails in this file.
+You cannot run commands. In your reply, ask whoever called you to run `python tools/dashboard_sync.py` so this record reaches the dashboard.

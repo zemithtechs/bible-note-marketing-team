@@ -6,3 +6,10 @@ reports/data/
 # Other projects the founder added for reference. They hold keys and old posts: never commit.
 claude-linkedin-auto-poster/
 treg/
+
+# Creator leads hold people's details and this repo is public: never commit.
+creators/leads.csv
+creators/approval-queue.md
+.wrangler/
+__pycache__/
+.dev.vars

@@ -1,0 +1,15 @@
+{
+ "pinterest": {
+  "id": "6b1dc469466ad54a0791a272",
+  "status": "sent",
+  "dueAt": "2026-12-12T22:02:17.967Z"
+ },
+ "tiktok": {
+  "id": "6b1dc592466ad54a0791f06a",
+  "status": "sending"
+ },
+ "facebook": {
+  "id": "386228331243143_122229075698449521",
+  "post_supports_client_mutation_id": true
+ }
+}

@@ -1,0 +1,28 @@
+# Marketing dashboard. Separate from the main website and the app.
+# Secrets are set with `npx wrangler@4 secret put NAME`, never written here:
+# DASHBOARD_PASSWORD, SESSION_SECRET, INGEST_TOKEN, RESEND_API_KEY, EMAIL_FROM,
+# TREG_RESEARCH_TOKEN, TREG_PUBLISH_TOKEN, BUFFER_API_TOKEN
+name = "bible-marketing-dashboard"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+workers_dev = true
+preview_urls = false
+# Add back once wrangler is signed in to the account that holds the domain:
+# routes = [{ pattern = "marketing.biblestudynotestaker.com", custom_domain = true, zone_name = "biblestudynotestaker.com" }]
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bible-marketing"
+database_id = "ee4d4c69-355a-4719-869e-117cd424a1f7"
+migrations_dir = "migrations"
+
+[triggers]
+crons = ["0 5 * * *"]
+
+[observability]
+enabled = true

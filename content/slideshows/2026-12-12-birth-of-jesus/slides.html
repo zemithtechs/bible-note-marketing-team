@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000}
+.slide{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Georgia,'Times New Roman',serif;color:#fdf6e3;
+  background:radial-gradient(ellipse at 50% 28%,#3b2a6b 0%,#1b1f4d 38%,#0a0d28 80%);}
+.stars{position:absolute;inset:0}
+.hills{position:absolute;left:0;right:0;bottom:0;height:520px}
+.glow{position:absolute;left:50%;top:330px;width:900px;height:900px;transform:translate(-50%,-50%);
+  background:radial-gradient(circle,rgba(255,214,120,.55) 0%,rgba(255,200,90,.18) 38%,transparent 68%)}
+.star{position:absolute;left:50%;top:330px;transform:translate(-50%,-50%);filter:drop-shadow(0 0 40px #ffd77a)}
+.pad{position:absolute;left:90px;right:90px}
+.kicker{font:600 34px/1.2 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#f1c75b;text-align:center}
+.h1{text-wrap:balance;font-size:108px;line-height:1.08;font-weight:700;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.sub{font-size:50px;line-height:1.35;text-align:center;color:#e9deca;font-style:italic}
+.verse{font-size:80px;line-height:1.28;text-align:center;font-weight:400;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.ref{font:600 46px Arial,sans-serif;letter-spacing:.12em;text-align:center;color:#f1c75b;text-transform:uppercase}
+.rule{width:180px;height:4px;background:#f1c75b;margin:0 auto;border-radius:2px}
+.swipe{position:absolute;bottom:90px;left:0;right:0;text-align:center;font:600 34px Arial,sans-serif;letter-spacing:.2em;color:#f1c75b;text-transform:uppercase}
+.dots{position:absolute;top:70px;left:0;right:0;display:flex;gap:16px;justify-content:center}
+.dots i{width:70px;height:8px;border-radius:4px;background:rgba(255,255,255,.28)}
+.dots i.on{background:#f1c75b}
+.card{background:rgba(255,255,255,.08);border:2px solid rgba(241,199,91,.45);border-radius:56px;padding:70px 60px;text-align:center;backdrop-filter:blur(4px)}
+.icon{width:300px;height:300px;border-radius:70px;display:block;margin:0 auto 40px;box-shadow:0 20px 60px rgba(0,0,0,.55),0 0 0 6px rgba(241,199,91,.5)}
+.appname{font:700 58px/1.15 Arial,sans-serif;color:#fff}
+.free{font:400 44px/1.35 Arial,sans-serif;color:#e9deca;margin-top:26px}
+.pill{display:inline-block;margin-top:44px;padding:26px 54px;border-radius:60px;background:#f1c75b;color:#1b1f4d;font:700 44px Arial,sans-serif}
+</style></head><body>
+
+<!-- SLIDE 1: hook -->
+<div class="slide" id="s1">
+  <svg class="stars" viewBox="0 0 1080 1920" id="st1"></svg>
+  <div class="dots"><i class="on"></i><i></i><i></i><i></i></div>
+  <div class="glow"></div>
+  <svg class="star" width="420" height="420" viewBox="-100 -100 200 200"><path d="M0-95 L14-14 L95 0 L14 14 L0 95 L-14 14 L-95 0 L-14-14Z" fill="#ffe29a"/><path d="M0-60 L9-9 L60 0 L9 9 L0 60 L-9 9 L-60 0 L-9-9Z" fill="#fff8e0"/></svg>
+  <div class="pad" style="top:640px">
+    <div class="kicker">The Christmas story</div>
+    <div style="height:50px"></div>
+    <div class="h1">Send this to someone who needs good news today</div>
+    <div style="height:56px"></div>
+    <div class="sub">The first Christmas message ever spoken.</div>
+  </div>
+  <svg class="hills" viewBox="0 0 1080 520" preserveAspectRatio="none"><path d="M0 330 Q240 190 520 300 T1080 250 V520 H0Z" fill="#0b1030"/><path d="M0 410 Q300 300 600 390 T1080 360 V520 H0Z" fill="#05071a"/></svg>
+  <div class="swipe">Swipe →</div>
+</div>
+
+<!-- SLIDE 2: verse -->
+<div class="slide" id="s2">
+  <svg class="stars" viewBox="0 0 1080 1920" id="st2"></svg>
+  <div class="dots"><i></i><i class="on"></i><i></i><i></i></div>
+  <div class="glow" style="top:300px;opacity:.7"></div>
+  <svg class="star" width="220" height="220" style="top:300px" viewBox="-100 -100 200 200"><path d="M0-95 L14-14 L95 0 L14 14 L0 95 L-14 14 L-95 0 L-14-14Z" fill="#ffe29a"/></svg>
+  <div class="pad" style="top:560px">
+    <div class="verse">“For unto you is born this day in the city of David a Saviour, which is Christ the Lord.”</div>
+    <div style="height:70px"></div>
+    <div class="rule"></div>
+    <div style="height:56px"></div>
+    <div class="ref">Luke 2:11 · KJV</div>
+  </div>
+  <svg class="hills" viewBox="0 0 1080 520" preserveAspectRatio="none"><path d="M0 330 Q240 190 520 300 T1080 250 V520 H0Z" fill="#0b1030"/><path d="M0 410 Q300 300 600 390 T1080 360 V520 H0Z" fill="#05071a"/></svg>
+  <div class="swipe">Swipe →</div>
+</div>
+
+<!-- SLIDE 3: app -->
+<div class="slide" id="s3">
+  <svg class="stars" viewBox="0 0 1080 1920" id="st3"></svg>
+  <div class="dots"><i></i><i></i><i class="on"></i><i></i></div>
+  <div class="pad" style="top:300px">
+    <div class="kicker" style="margin-bottom:60px">Make it yours</div>
+    <div class="h1" style="font-size:84px">Write down what this verse means to you</div>
+    <div style="height:80px"></div>
+    <div class="card">
+      <img class="icon" src="app-icon.png">
+      <div class="appname">Bible Study Notes &amp; Recorder</div>
+      <div class="free">Attach your notes to any verse.<br>Free to start on Android.</div>
+      <div class="pill">Search it on Google Play</div>
+    </div>
+  </div>
+  <svg class="hills" style="opacity:.9" viewBox="0 0 1080 520" preserveAspectRatio="none"><path d="M0 330 Q240 190 520 300 T1080 250 V520 H0Z" fill="#0b1030"/><path d="M0 410 Q300 300 600 390 T1080 360 V520 H0Z" fill="#05071a"/></svg>
+  <div class="swipe">Swipe →</div>
+</div>
+
+<!-- SLIDE 4: question -->
+<div class="slide" id="s4">
+  <svg class="stars" viewBox="0 0 1080 1920" id="st4"></svg>
+  <div class="dots"><i></i><i></i><i></i><i class="on"></i></div>
+  <div class="glow" style="top:560px"></div>
+  <svg class="star" width="300" height="300" style="top:560px" viewBox="-100 -100 200 200"><path d="M0-95 L14-14 L95 0 L14 14 L0 95 L-14 14 L-95 0 L-14-14Z" fill="#ffe29a"/><path d="M0-60 L9-9 L60 0 L9 9 L0 60 L-9 9 L-60 0 L-9-9Z" fill="#fff8e0"/></svg>
+  <div class="pad" style="top:880px">
+    <div class="h1" style="font-size:96px">What does Christmas mean to you this year?</div>
+    <div style="height:64px"></div>
+    <div class="sub">Tell us in the comments 🙏<br>and send this to someone who needs it.</div>
+  </div>
+  <svg class="hills" viewBox="0 0 1080 520" preserveAspectRatio="none"><path d="M0 330 Q240 190 520 300 T1080 250 V520 H0Z" fill="#0b1030"/><path d="M0 410 Q300 300 600 390 T1080 360 V520 H0Z" fill="#05071a"/></svg>
+</div>
+
+<script>
+function rnd(seed){return()=> (seed=(seed*16807)%2147483647)/2147483647}
+for(let n=1;n<=4;n++){
+  const r=rnd(n*977+13),el=document.getElementById('st'+n);let h='';
+  for(let i=0;i<110;i++){const x=r()*1080,y=r()*1500,s=r()*3.2+.8;h+=`<circle cx="${x}" cy="${y}" r="${s}" fill="#fff" opacity="${(r()*.6+.3).toFixed(2)}"/>`}
+  el.innerHTML=h;
+}
+</script>
+</body></html>
