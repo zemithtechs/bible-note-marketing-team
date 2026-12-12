@@ -1,0 +1,4 @@
+.env
+*.key
+reports/data/
+.claude/settings.local.json
