@@ -2,3 +2,7 @@
 *.key
 reports/data/
 .claude/settings.local.json
+
+# Other projects the founder added for reference. They hold keys and old posts: never commit.
+claude-linkedin-auto-poster/
+treg/
